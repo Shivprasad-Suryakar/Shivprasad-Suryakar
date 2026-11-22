@@ -96,10 +96,10 @@ flowchart LR
 
 ## 🎯 Career Interests
 
-- DevOps Engineering
-- Cloud Engineering
-- Site Reliability Engineering (SRE)
-- Kubernetes Administration
+- System Administration
+- Cloud Engineer
+- Site Reliability Engineer (SRE)
+- Devops Engineer
 - Cloud Infrastructure Automation
 
 ---
