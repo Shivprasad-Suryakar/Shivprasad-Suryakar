@@ -4,7 +4,7 @@
 
 ### 🚀 Aspiring DevOps Engineer | Cloud Enthusiast | MCA Student
 
-![Profile Views](https://komarev.com/ghpvc/?username=Shivprasad-Suryakar&color=blue&style=flat)
+![PROFILE VIEWS](https://komarev.com/ghpvc/?username=Shivprasad-Suryakar&color=blue&style=flat)
 
 <br/>
 
