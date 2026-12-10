@@ -28,7 +28,8 @@
 
 🚀 MCA Graduate | DevOps Enthusiast | Cloud Learner
 
-I am passionate about DevOps, Cloud Computing, Automation, and Infrastructure Management. I enjoy working with modern technologies and learning how applications are built, deployed, monitored, and maintained in production environments. My goal is to develop expertise in cloud-native technologies, CI/CD pipelines, containerization, and infrastructure automation while contributing to innovative projects.
+I am an MCA graduate with a strong passion for DevOps, Cloud Computing, Automation, and Infrastructure Management. I enjoy exploring modern technologies and gaining hands-on experience in designing, deploying, monitoring, and maintaining scalable applications and infrastructure. I have a keen interest in understanding the complete application lifecycle, from development and deployment to monitoring and maintenance. Committed to continuous learning, I aim to build expertise in cloud-native technologies, CI/CD pipelines, containerization, and infrastructure automation while contributing to innovative and efficient solutions.
+
 
 - 🎓 MCA (2025–2027)
 - 🎓 BCS (2022–2025)
