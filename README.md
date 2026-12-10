@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Shivprasad Vishwanath Suryakar
 
-### 🚀 Aspiring DevOps Engineer | Cloud Enthusiast | MCA Student
+🚀 Aspiring DevOps Engineer | Cloud Enthusiast 
 
 ![PROFILE VIEWS](https://komarev.com/ghpvc/?username=Shivprasad-Suryakar&color=blue&style=flat)
 
