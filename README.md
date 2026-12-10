@@ -26,7 +26,9 @@
 
 ## 👨‍💻 About Me 
 
-I am an MCA student passionate about **DevOps, Cloud Computing, Automation, and Infrastructure Management**. I enjoy learning modern technologies and understanding how applications are developed, deployed, monitored, and maintained.
+🚀 MCA Graduate | DevOps Enthusiast | Cloud Learner
+
+I am passionate about DevOps, Cloud Computing, Automation, and Infrastructure Management. I enjoy working with modern technologies and learning how applications are built, deployed, monitored, and maintained in production environments. My goal is to develop expertise in cloud-native technologies, CI/CD pipelines, containerization, and infrastructure automation while contributing to innovative projects.
 
 - 🎓 MCA (2025–2027)
 - 🎓 BCS (2022–2025)
