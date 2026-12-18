@@ -63,7 +63,9 @@ I am an MCA graduate with a strong passion for DevOps, Cloud Computing, Automati
 
 <p>
 <img src="https://skillicons.dev/icons?i=jenkins,github,git" height="50"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="50" height="50" title="GitHub Actions"/>
 </p>
+
 
 ### 📊 Monitoring & Observability
 
