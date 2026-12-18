@@ -76,7 +76,7 @@ I am an MCA graduate with a strong passion for DevOps, Cloud Computing, Automati
 ### 💻 Programming & Scripting
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,bash,php" height="50"/>
+<img src="https://skillicons.dev/icons?i=python,bash" height="50"/>
 </p>
 
 ### 🗄️ Database & Web Technologies
