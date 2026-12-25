@@ -41,12 +41,6 @@ I am an MCA graduate with a strong passion for DevOps, Cloud Computing, Automati
 
 ## 🛠️ DevOps Tools & Technologies
 
-### ☁️ Cloud Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws" height="50"/>
-</p>
-
 ### 🐧 Operating Systems
 
 <p>
@@ -58,6 +52,14 @@ I am an MCA graduate with a strong passion for DevOps, Cloud Computing, Automati
 <p>
 <img src="https://skillicons.dev/icons?i=docker,kubernetes" height="50"/>
 </p>
+
+### ☁️ Cloud Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws" height="50"/>
+</p>
+
+
 
 ### 🔄 CI/CD & GitOps
 
