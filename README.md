@@ -34,7 +34,7 @@ I am an MCA graduate with a strong passion for DevOps, Cloud Computing, Automati
 - 🎓 MCA (2025–2027)
 - 🎓 BCS (2022–2025)
 - 🐧 Building automation solutions with Bash and PowerShell.
-- 🐳 Exploring containerization with Docker.
+- 🐳 Exploring containerization with Docker and Podman.
 - ☸️ Proficient In Linux, Docker, Kubernetes & OpenShift, AWS. 
 - 🔄 Hands on Knowledge of CI/CD and GitOps workflows.
 - ☁️ Passionate about DevOps and Cloud Native Technologies
